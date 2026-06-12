@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: tio-marcos-elusa
+    env: docker
+    buildCommand: ""
+    startCommand: "apache2-foreground"
+    healthCheckPath: /
+    ports:
+      - 80
+    disks:
+      - name: data-disk
+        path: /var/www/html/data
+      - name: uploads-disk
+        path: /var/www/html/uploads
